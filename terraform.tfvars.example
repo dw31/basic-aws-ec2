@@ -1,0 +1,4 @@
+aws_region       = "us-east-1"
+project_name     = "basic-ec2"
+allowed_ssh_cidr = "203.0.113.10/32"
+instance_type    = "t3.medium"
